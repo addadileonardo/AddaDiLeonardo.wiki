@@ -14,4 +14,3 @@
 * Xamarin.Essentials v1.5.1
 * Xamarin.FFImageLoading.Forms v2.4.11.982
 * Xamarin.Forms v4.5.0.495
-
